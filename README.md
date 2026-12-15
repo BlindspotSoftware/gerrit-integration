@@ -87,7 +87,7 @@ const CONFIG = Object.freeze({
 
 **Required Configuration:**
 
-- `ORGANIZATION`: Your FirmwareCI organization name (used to generate links in the UI)
+- `ORGANIZATION`: Your FirmwareCI organization name, the one your Jenkins job's token belongs to. The links in the UI point into it, and the checks show only the runs it started. A name that matches no organization shows no checks.
 
 ## Jenkins Integration
 
