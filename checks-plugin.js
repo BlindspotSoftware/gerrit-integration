@@ -1,13 +1,13 @@
 /**
  * FirmwareCI Checks Plugin for Gerrit
  * Provides integration between FirmwareCI job requests and Gerrit checks.
- * @version 1.1.0
+ * @version 1.1.1
  * @author FirmwareCI Team
  */
 
 // Configuration constants
 const CONFIG = Object.freeze({
-  PLUGIN_VERSION: "1.1.0",
+  PLUGIN_VERSION: "1.1.1",
   API_VERSION: "3.12.0",
   FIRMWARE_CI_API_URL: "https://api.firmware-ci.com/v0",
   FIRMWARE_CI_URL: "https://app.firmware-ci.com",
@@ -127,6 +127,7 @@ class FirmwareChecks {
       patchset: String(patchset),
       project: project,
       commit_hash: commitHash,
+      organization: CONFIG.ORGANIZATION,
     };
 
     const response = await fetch(requestUrl, {
